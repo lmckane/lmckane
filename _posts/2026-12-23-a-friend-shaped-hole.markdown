@@ -1,7 +1,7 @@
 ---
 layout: post
 title: A Friend-Shaped Hole
-date: 2026-12-26 00:00:00 +0000
+date: 2026-12-23 00:00:00 +0000
 tags: [poetry]
 description: I have a friend-shaped hole in my heart,
 ---

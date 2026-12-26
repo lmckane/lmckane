@@ -1,7 +1,7 @@
 ---
 layout: post
 title: To be Human
-date: 2026-12-26 00:01:00 +0000
+date: 2026-11-29 00:01:00 +0000
 tags: [poetry]
 description: I do not love because I expect to be loved in return.
 ---
